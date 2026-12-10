@@ -1,0 +1,26 @@
+# Файлы Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+matMulOMP/
+*.sln
+*.vcxproj
+*.filters
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exp
+
+# Скомпилированные exe
+*.exe
+
+# Сгенерированные матрицы (чтобы не засорять репозиторий)
+matrix_A_*.txt
+matrix_B_*.txt
+matrix_C_*.txt
+
+# Python
+__pycache__/
+*.pyc
